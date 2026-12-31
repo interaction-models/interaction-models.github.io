@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interaction Models Survey</title>
+  <meta name="description" content="Interaction Models: Foundations, Advances, and Opportunities. A survey of real-time interaction models through the lens of full-duplex interaction, covering speech, audiovisual perception, audiovisual generation, and agentic interaction.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Interaction Models: Foundations, Advances, and Opportunities">
+  <meta property="og:description" content="A survey of real-time interaction models: full-duplex speech, audiovisual perception and generation, and agentic task execution.">
+  <meta property="og:url" content="https://interaction-models.github.io/">
+  <meta property="og:image" content="https://interaction-models.github.io/static/images/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="static/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <nav class="topbar-inner" aria-label="Sections">
+      <a class="brand" href="#top">Interaction Models</a>
+      <div class="navlinks">
+        <a href="#abstract">Abstract</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#settings">Settings</a>
+        <a href="#benchmarks">Benchmarks</a>
+        <a href="#challenges">Challenges</a>
+        <a href="#citation">Citation</a>
+      </div>
+    </nav>
+    <div class="topbar-rule" aria-hidden="true"></div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">A Survey</p>
+        <h1 class="title">Interaction Models</h1>
+        <p class="subtitle">Foundations, Advances, and Opportunities</p>
+
+        <!--
+          Authors and affiliations are not finalized yet.
+          When ready, replace the placeholder below, e.g.:
+          <p class="authors">
+            <span class="author"><a href="#">First Author</a><sup>1,*</sup></span>
+            <span class="author"><a href="#">Second Author</a><sup>2,*</sup></span>
+          </p>
+          <p class="affiliations"><span><sup>1</sup>Institution A</span> <span><sup>2</sup>Institution B</span></p>
+          <p class="notes"><sup>*</sup>Equal contribution</p>
+        -->
+        <p class="authors authors-pending">Authors to be announced</p>
+
+        <div class="actions">
+          <!-- Replace with <a class="btn" href="https://arxiv.org/abs/XXXX.XXXXX"> once the paper is public. -->
+          <span class="btn btn-disabled" aria-disabled="true" title="Coming soon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+            Paper <em>coming soon</em>
+          </span>
+          <a class="btn" href="https://github.com/Chengbin-Liang/Awesome-Interaction-Models" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+            Awesome List
+          </a>
+          <a class="btn" href="#citation">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6"/></svg>
+            BibTeX
+          </a>
+        </div>
+
+        <dl class="stats">
+          <div><dt>84</dt><dd>models on the timeline</dd></div>
+          <div><dt>4</dt><dd>interaction settings</dd></div>
+          <div><dt>24</dt><dd>interaction datasets</dd></div>
+          <div><dt>75</dt><dd>benchmarks compared</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============================== TEASER ============================== -->
+    <section class="teaser">
+      <div class="wrap wide">
+        <figure class="figure">
+          <div class="figure-panel">
+            <a class="zoom" href="static/images/teaser-four-dimensions.svg" target="_blank" rel="noopener" title="Open full-size figure"><img src="static/images/teaser-four-dimensions.svg" width="960" height="438"
+                 alt="Four panels contrasting conventional and real-time interaction: (a) turn-based versus full-duplex speech with a backchannel and an interruption; (b) speech-only versus audiovisual interaction where the assistant reads a gate sign; (c) reactive versus proactive interaction where the assistant announces a canceled flight; (d) conversation versus task execution where the user redirects a booking from Thursday to Friday."></a>
+          </div>
+          <figcaption><strong>Four dimensions of real-time interaction.</strong> (a) In full-duplex dialogue, speech can overlap during a brief acknowledgment or an interruption (shaded intervals). (b) The assistant interprets visual cues and responds with speech and facial expressions. (c) An environmental change prompts the assistant to speak first. (d) The user redirects a task in progress through a spoken correction.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================== ABSTRACT ============================== -->
+    <section id="abstract" class="section">
+      <div class="wrap narrow">
+        <h2 class="section-title">Abstract</h2>
+        <p class="abstract">Real-time interaction requires models to continuously process incoming information and adapt their behavior even while speaking or executing tasks. Full-duplex interaction provides the foundation for this capability and raises a central question: <em>when and how should new information influence what a model says and does?</em> Research addressing this question remains fragmented across speech, multimodal, and agentic interaction. In this survey, we bring these research directions together through the unifying lens of full-duplex interaction. We begin with full-duplex speech interaction, examining how models listen while speaking and dynamically manage conversational turns. We then explore how audiovisual perception and generation extend the ways models interpret user intentions and express feedback. We further examine how agentic interaction enables models to coordinate ongoing dialogue with task execution as user intentions and task states evolve. We systematically review the architectures, representations, data construction strategies, and training paradigms underlying these capabilities. We also analyze existing datasets and benchmarks to assess how well current evaluation protocols capture the temporal dynamics of real-world interaction. Finally, we identify open challenges and outline future research directions toward more natural and proactive real-time interaction and sustained human–AI collaboration.</p>
+
+        <blockquote class="pull">
+          <span class="pull-label">Central question</span>
+          When and how should incoming information influence what a model says and does?
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============================== TIMELINE ============================== -->
+    <section id="timeline" class="section section-soft">
+      <div class="wrap xwide">
+        <div class="section-head">
+          <h2 class="section-title">Evolution of Interaction Models</h2>
+          <p class="section-lede">From SpeechGPT in 2023 to the full-duplex audiovisual and agentic systems of late 2026. Fill colors indicate input and output modalities, and outlines mark models that call tools directly or delegate tasks.</p>
+          <p class="hint"><span class="hint-dot" aria-hidden="true"></span>Click any model to open its paper or release page. Click a section box to jump to that part of the survey.<span class="mobile-only"> Scroll sideways to see the full timeline.</span></p>
+        </div>
+
+        <figure class="figure">
+          <div class="figure-panel timeline-scroll" tabindex="0" aria-label="Timeline of interaction models, scrollable on small screens">
+            <div class="timeline-canvas">
+              <img src="static/images/timeline.svg" width="1473" height="787"
+                   alt="Timeline of interaction models from 2023 to December 2026, grouped by release period, with a legend mapping Sections 3 to 6 to their input and output modalities: speech to speech; speech and video to speech; speech, optionally with video, to speech and video; and models that call tools or delegate to a backend agent.">
+          <!-- Clickable regions generated from the paper source (02-timeline-links.tex); positions are % of the figure. -->
+          <a class="tl-hit" href="https://aclanthology.org/2023.findings-emnlp.1055/" target="_blank" rel="noopener" style="left:5.956%;top:1.206%;width:8.324%;height:3.144%" aria-label="SpeechGPT" data-name="SpeechGPT"></a>
+          <a class="tl-hit" href="https://github.com/kyutai-labs/moshi" target="_blank" rel="noopener" style="left:4.085%;top:15.498%;width:5.575%;height:3.144%" aria-label="Moshi" data-name="Moshi"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2409.15594" target="_blank" rel="noopener" style="left:2.138%;top:19.928%;width:7.522%;height:3.144%" aria-label="SyncLLM" data-name="SyncLLM"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2410.17799" target="_blank" rel="noopener" style="left:0.878%;top:24.359%;width:8.782%;height:3.144%" aria-label="OmniFlatten" data-name="OmniFlatten"></a>
+          <a class="tl-hit" href="https://github.com/zai-org/GLM-4-Voice" target="_blank" rel="noopener" style="left:0.305%;top:28.790%;width:9.354%;height:3.144%" aria-label="GLM-4-Voice" data-name="GLM-4-Voice"></a>
+          <a class="tl-hit" href="https://proceedings.mlr.press/v267/wang25aw.html" target="_blank" rel="noopener" style="left:0.649%;top:33.220%;width:9.011%;height:3.144%" aria-label="Freeze-Omni" data-name="Freeze-Omni"></a>
+          <a class="tl-hit" href="https://openai.com/index/hello-gpt-4o/" target="_blank" rel="noopener" style="left:3.245%;top:37.651%;width:6.415%;height:3.144%" aria-label="GPT-4o" data-name="GPT-4o"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2410.11190" target="_blank" rel="noopener" style="left:0.955%;top:42.081%;width:8.705%;height:3.144%" aria-label="Mini-Omni2" data-name="Mini-Omni2"></a>
+          <a class="tl-hit" href="https://github.com/MiG-NJU/VITA" target="_blank" rel="noopener" style="left:2.482%;top:46.512%;width:7.178%;height:3.144%" aria-label="VITA-1.5" data-name="VITA-1.5"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2504.18425" target="_blank" rel="noopener" style="left:12.982%;top:15.927%;width:8.438%;height:3.144%" aria-label="Kimi-Audio" data-name="Kimi-Audio"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2505.02625" target="_blank" rel="noopener" style="left:10.729%;top:20.357%;width:10.691%;height:3.144%" aria-label="LLaMA-Omni 2" data-name="LLaMA-Omni 2"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2505.17060" target="_blank" rel="noopener" style="left:10.080%;top:24.788%;width:11.340%;height:3.144%" aria-label="SALMONN-omni" data-name="SALMONN-omni"></a>
+          <a class="tl-hit" href="https://openai.com/index/introducing-gpt-realtime/" target="_blank" rel="noopener" style="left:11.798%;top:29.329%;width:9.622%;height:3.144%" aria-label="GPT-Realtime" data-name="GPT-Realtime"></a>
+          <a class="tl-hit" href="https://github.com/stepfun-ai/Step-Audio2" target="_blank" rel="noopener" style="left:12.447%;top:33.981%;width:8.973%;height:3.144%" aria-label="Step-Audio 2" data-name="Step-Audio 2"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2509.06502" target="_blank" rel="noopener" style="left:12.409%;top:38.523%;width:9.011%;height:3.144%" aria-label="FireRedChat" data-name="FireRedChat"></a>
+          <a class="tl-hit" href="https://qwenlm.github.io/blog/qwen2.5-omni/" target="_blank" rel="noopener" style="left:11.416%;top:42.953%;width:10.004%;height:3.144%" aria-label="Qwen2.5-Omni" data-name="Qwen2.5-Omni"></a>
+          <a class="tl-hit" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-updates-io-2025/" target="_blank" rel="noopener" style="left:13.516%;top:47.530%;width:7.904%;height:4.788%" aria-label="Gemini 2.5 Flash Live" data-name="Gemini 2.5 Flash Live"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2509.17765" target="_blank" rel="noopener" style="left:12.256%;top:53.751%;width:9.164%;height:3.144%" aria-label="Qwen3-Omni" data-name="Qwen3-Omni"></a>
+          <a class="tl-hit" href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/6d8af672c0bca7a4be6f0cd0d229c05c-Abstract-Conference.html" target="_blank" rel="noopener" style="left:15.005%;top:58.181%;width:6.415%;height:3.144%" aria-label="ELLSA" data-name="ELLSA"></a>
+          <a class="tl-hit" href="https://huggingface.co/nvidia/personaplex-7b-v1" target="_blank" rel="noopener" style="left:23.520%;top:6.608%;width:8.553%;height:3.144%" aria-label="PersonaPlex" data-name="PersonaPlex"></a>
+          <a class="tl-hit" href="https://developers.openai.com/api/docs/models/gpt-realtime-1.5" target="_blank" rel="noopener" style="left:23.520%;top:10.828%;width:10.004%;height:4.788%" aria-label="GPT-Realtime-1.5" data-name="GPT-Realtime-1.5"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2603.14877" target="_blank" rel="noopener" style="left:23.520%;top:16.691%;width:9.584%;height:3.144%" aria-label="SoulX-Duplug" data-name="SoulX-Duplug"></a>
+          <a class="tl-hit" href="https://seed.bytedance.com/en/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction" target="_blank" rel="noopener" style="left:23.520%;top:20.765%;width:7.560%;height:3.144%" aria-label="Seeduplex" data-name="Seeduplex"></a>
+          <a class="tl-hit" href="https://proceedings.mlr.press/v306/chien26b.html" target="_blank" rel="noopener" style="left:23.520%;top:24.838%;width:8.171%;height:3.144%" aria-label="MoshiRAG" data-name="MoshiRAG"></a>
+          <a class="tl-hit" href="https://docs.grok.com/developers/release-notes" target="_blank" rel="noopener" style="left:23.520%;top:29.022%;width:9.774%;height:3.144%" aria-label="Grok Voice 1.0" data-name="Grok Voice 1.0"></a>
+          <a class="tl-hit" href="https://huggingface.co/openbmb/MiniCPM-o-4_5" target="_blank" rel="noopener" style="left:23.520%;top:33.206%;width:10.156%;height:3.144%" aria-label="MiniCPM-o 4.5" data-name="MiniCPM-o 4.5"></a>
+          <a class="tl-hit" href="https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-3-1-flash-live/" target="_blank" rel="noopener" style="left:23.520%;top:37.426%;width:7.827%;height:4.788%" aria-label="Gemini 3.1 Flash Live" data-name="Gemini 3.1 Flash Live"></a>
+          <a class="tl-hit" href="https://qwen.ai/blog?id=qwen3.5-omni" target="_blank" rel="noopener" style="left:23.520%;top:43.435%;width:10.004%;height:4.788%" aria-label="Qwen3.5-Omni Realtime" data-name="Qwen3.5-Omni Realtime"></a>
+          <a class="tl-hit" href="https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api/" target="_blank" rel="noopener" style="left:34.172%;top:17.602%;width:10.576%;height:3.144%" aria-label="GPT-Realtime-2" data-name="GPT-Realtime-2"></a>
+          <a class="tl-hit" href="https://www.stepfun.com/news/stepaudio-2-5-realtime" target="_blank" rel="noopener" style="left:34.172%;top:21.822%;width:9.431%;height:4.788%" aria-label="StepAudio 2.5 Realtime" data-name="StepAudio 2.5 Realtime"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2606.14528" target="_blank" rel="noopener" style="left:34.172%;top:27.575%;width:10.614%;height:3.144%" aria-label="BayLing-Duplex" data-name="BayLing-Duplex"></a>
+          <a class="tl-hit" href="https://thinkingmachines.ai/blog/interaction-models/" target="_blank" rel="noopener" style="left:34.172%;top:31.795%;width:11.340%;height:4.788%" aria-label="TML-Interaction-Small" data-name="TML-Interaction-Small"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2606.09186" target="_blank" rel="noopener" style="left:34.172%;top:37.769%;width:8.820%;height:3.144%" aria-label="DuplexOmni" data-name="DuplexOmni"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2606.14777" target="_blank" rel="noopener" style="left:34.172%;top:42.099%;width:7.942%;height:4.788%" aria-label="JoyAI-VL-Interaction" data-name="JoyAI-VL-Interaction"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2606.21970" target="_blank" rel="noopener" style="left:34.172%;top:47.962%;width:8.247%;height:3.144%" aria-label="Moshi-Face" data-name="Moshi-Face"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2606.25041" target="_blank" rel="noopener" style="left:34.172%;top:52.036%;width:9.851%;height:3.144%" aria-label="Wan-Streamer" data-name="Wan-Streamer"></a>
+          <a class="tl-hit" href="https://developers.openai.com/api/docs/models/gpt-realtime-2.1" target="_blank" rel="noopener" style="left:46.047%;top:13.672%;width:10.004%;height:4.788%" aria-label="GPT-Realtime-2.1" data-name="GPT-Realtime-2.1"></a>
+          <a class="tl-hit" href="https://aclanthology.org/2026.acl-long.419/" target="_blank" rel="noopener" style="left:46.047%;top:19.535%;width:7.942%;height:3.144%" aria-label="Lychee-FD" data-name="Lychee-FD"></a>
+          <a class="tl-hit" href="https://openai.com/index/introducing-gpt-live/" target="_blank" rel="noopener" style="left:46.047%;top:23.719%;width:8.362%;height:3.144%" aria-label="GPT-Live-1" data-name="GPT-Live-1"></a>
+          <a class="tl-hit" href="https://docs.grok.com/developers/release-notes" target="_blank" rel="noopener" style="left:46.047%;top:28.014%;width:9.774%;height:3.144%" aria-label="Grok Voice 2.0" data-name="Grok Voice 2.0"></a>
+          <a class="tl-hit" href="https://help.aliyun.com/zh/model-studio/qwen-audio-3-0-realtime-plus" target="_blank" rel="noopener" style="left:46.047%;top:32.345%;width:9.851%;height:4.788%" aria-label="Qwen-Audio-3.0-Realtime-Plus" data-name="Qwen-Audio-3.0-Realtime-Plus"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2609.21967" target="_blank" rel="noopener" style="left:46.047%;top:38.355%;width:10.004%;height:4.788%" aria-label="NemotronLabs VoiceChat" data-name="NemotronLabs VoiceChat"></a>
+          <a class="tl-hit" href="https://www.boson.ai/blog/higgs-realtime-1-5" target="_blank" rel="noopener" style="left:46.047%;top:44.364%;width:8.530%;height:4.788%" aria-label="Higgs Realtime v1" data-name="Higgs Realtime v1"></a>
+          <a class="tl-hit" href="https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction" target="_blank" rel="noopener" style="left:46.047%;top:50.339%;width:9.164%;height:3.144%" aria-label="SeedRealtime" data-name="SeedRealtime"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2609.14005" target="_blank" rel="noopener" style="left:56.623%;top:7.505%;width:8.514%;height:4.788%" aria-label="StepAudio 3 Realtime" data-name="StepAudio 3 Realtime"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2609.25195" target="_blank" rel="noopener" style="left:56.623%;top:13.515%;width:9.164%;height:4.788%" aria-label="Qwen-Audio-Agent" data-name="Qwen-Audio-Agent"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2609.34247" target="_blank" rel="noopener" style="left:56.623%;top:19.489%;width:10.691%;height:3.144%" aria-label="SALMONN-duo" data-name="SALMONN-duo"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2609.25176" target="_blank" rel="noopener" style="left:56.623%;top:23.819%;width:9.240%;height:4.788%" aria-label="Qwen-Audio-3.1-Realtime" data-name="Qwen-Audio-3.1-Realtime"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2609.08977" target="_blank" rel="noopener" style="left:56.623%;top:29.794%;width:6.300%;height:3.144%" aria-label="Gander" data-name="Gander"></a>
+          <a class="tl-hit" href="https://github.com/inclusionAI/Realtime-Venus" target="_blank" rel="noopener" style="left:56.623%;top:34.088%;width:10.385%;height:3.144%" aria-label="Realtime-Venus" data-name="Realtime-Venus"></a>
+          <a class="tl-hit" href="https://www.alibabacloud.com/help/en/model-studio/qwen3-8-omni-flash-realtime" target="_blank" rel="noopener" style="left:56.623%;top:38.383%;width:10.004%;height:3.144%" aria-label="Qwen3.8-Omni" data-name="Qwen3.8-Omni"></a>
+          <a class="tl-hit" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/new-gemini-dialogue-models/" target="_blank" rel="noopener" style="left:56.623%;top:42.678%;width:10.347%;height:3.144%" aria-label="Gemini 3.8 Live" data-name="Gemini 3.8 Live"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2609.22913" target="_blank" rel="noopener" style="left:56.623%;top:46.862%;width:6.758%;height:3.144%" aria-label="AVTR-1" data-name="AVTR-1"></a>
+          <a class="tl-hit" href="https://research.meta.ai/blog/bringing-your-muse-to-life" target="_blank" rel="noopener" style="left:56.623%;top:50.971%;width:9.927%;height:4.788%" aria-label="Muse Realtime Avatar" data-name="Muse Realtime Avatar"></a>
+          <a class="tl-hit" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-with-live-avatar/" target="_blank" rel="noopener" style="left:56.623%;top:56.870%;width:8.438%;height:4.788%" aria-label="Gemini 3.8 Live Avatar" data-name="Gemini 3.8 Live Avatar"></a>
+          <a class="tl-hit" href="https://grok.com/news/grok-voice-3" target="_blank" rel="noopener" style="left:67.887%;top:27.528%;width:9.813%;height:3.144%" aria-label="Grok Voice 3.0" data-name="Grok Voice 3.0"></a>
+          <a class="tl-hit" href="https://elevenlabs.io/docs/overview/capabilities/eleven-realtime" target="_blank" rel="noopener" style="left:67.887%;top:31.859%;width:6.987%;height:4.788%" aria-label="Eleven Realtime" data-name="Eleven Realtime"></a>
+          <a class="tl-hit" href="https://block.xyz/dessa" target="_blank" rel="noopener" style="left:67.887%;top:37.722%;width:5.307%;height:3.144%" aria-label="Dessa" data-name="Dessa"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2610.23804" target="_blank" rel="noopener" style="left:67.887%;top:41.906%;width:8.667%;height:3.144%" aria-label="Jarvis-Omni" data-name="Jarvis-Omni"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2610.21452" target="_blank" rel="noopener" style="left:67.887%;top:46.090%;width:7.178%;height:3.144%" aria-label="ELLSA 2" data-name="ELLSA 2"></a>
+          <a class="tl-hit" href="https://www.tavus.io/griffin" target="_blank" rel="noopener" style="left:67.887%;top:50.163%;width:8.324%;height:3.144%" aria-label="Griffin-Lite" data-name="Griffin-Lite"></a>
+          <a class="tl-hit" href="https://fish.audio/blog/introducing-live-3/" target="_blank" rel="noopener" style="left:78.310%;top:6.119%;width:10.385%;height:4.788%" aria-label="Fish Audio Live 3" data-name="Fish Audio Live 3"></a>
+          <a class="tl-hit" href="https://github.com/higurashi-ai/Haru" target="_blank" rel="noopener" style="left:78.310%;top:11.982%;width:6.949%;height:3.144%" aria-label="Haru-4B" data-name="Haru-4B"></a>
+          <a class="tl-hit" href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener" style="left:78.310%;top:16.166%;width:9.202%;height:3.144%" aria-label="GPT-Live-1.1" data-name="GPT-Live-1.1"></a>
+          <a class="tl-hit" href="https://phonic.ai/blog/phonic-1-1" target="_blank" rel="noopener" style="left:78.310%;top:20.461%;width:7.674%;height:3.144%" aria-label="Phonic-1.1" data-name="Phonic-1.1"></a>
+          <a class="tl-hit" href="https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live" target="_blank" rel="noopener" style="left:78.310%;top:24.791%;width:9.164%;height:4.788%" aria-label="Qwen-Audio-3.1-Live" data-name="Qwen-Audio-3.1-Live"></a>
+          <a class="tl-hit" href="https://github.com/adventists-ai/sophon-realtime" target="_blank" rel="noopener" style="left:78.310%;top:30.801%;width:8.400%;height:4.788%" aria-label="Sophon-Realtime v1" data-name="Sophon-Realtime v1"></a>
+          <a class="tl-hit" href="https://huggingface.co/blog/OpenMOSS-Team/moss-live" target="_blank" rel="noopener" style="left:78.310%;top:36.775%;width:8.324%;height:3.144%" aria-label="MOSS-Live" data-name="MOSS-Live"></a>
+          <a class="tl-hit" href="https://teloslab.com/research/introducing-telos-live-1" target="_blank" rel="noopener" style="left:78.310%;top:41.070%;width:8.591%;height:3.144%" aria-label="Telos-Live-1" data-name="Telos-Live-1"></a>
+          <a class="tl-hit" href="https://github.com/InternLM/Sage-Interaction" target="_blank" rel="noopener" style="left:78.310%;top:45.365%;width:10.576%;height:3.144%" aria-label="Sage-Interaction" data-name="Sage-Interaction"></a>
+          <a class="tl-hit" href="https://www.boson.ai/blog/higgs-realtime-duplex" target="_blank" rel="noopener" style="left:78.310%;top:49.696%;width:9.927%;height:4.788%" aria-label="Higgs Realtime Duplex" data-name="Higgs Realtime Duplex"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2611.15131" target="_blank" rel="noopener" style="left:78.310%;top:55.559%;width:5.995%;height:3.144%" aria-label="Duo v1" data-name="Duo v1"></a>
+          <a class="tl-hit" href="https://lingx.cn/live.html" target="_blank" rel="noopener" style="left:89.574%;top:2.946%;width:9.125%;height:3.144%" aria-label="LingX-Live-1" data-name="LingX-Live-1"></a>
+          <a class="tl-hit" href="https://github.com/AmphionTeam/AmphionLive" target="_blank" rel="noopener" style="left:89.574%;top:7.241%;width:9.278%;height:3.144%" aria-label="AmphionLive" data-name="AmphionLive"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2612.12517" target="_blank" rel="noopener" style="left:89.574%;top:11.571%;width:8.400%;height:4.788%" aria-label="Sophon-Realtime v2" data-name="Sophon-Realtime v2"></a>
+          <a class="tl-hit" href="https://arxiv.org/abs/2612.14829" target="_blank" rel="noopener" style="left:89.574%;top:17.545%;width:5.880%;height:3.144%" aria-label="X-Live" data-name="X-Live"></a>
+          <a class="tl-hit" href="https://github.com/fishaudio/fish-realtime" target="_blank" rel="noopener" style="left:89.574%;top:21.840%;width:10.271%;height:3.144%" aria-label="Realtime1-Mini" data-name="Realtime1-Mini"></a>
+          <a class="tl-hit" href="https://research.meta.ai/blog/muse-realtime-voice" target="_blank" rel="noopener" style="left:89.574%;top:26.170%;width:9.927%;height:4.788%" aria-label="Muse Realtime Voice" data-name="Muse Realtime Voice"></a>
+          <a class="tl-hit" href="https://aistudio.google.com/docs/models/gemini-4-live" target="_blank" rel="noopener" style="left:89.574%;top:32.145%;width:9.393%;height:3.144%" aria-label="Gemini 4 Live" data-name="Gemini 4 Live"></a>
+          <a class="tl-hit" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" target="_blank" rel="noopener" style="left:89.574%;top:36.475%;width:8.553%;height:4.788%" aria-label="Gemini Live Duplex 1" data-name="Gemini Live Duplex 1"></a>
+          <a class="tl-hit" href="https://thinkingmachines.ai/news/inkling-interaction/" target="_blank" rel="noopener" style="left:89.574%;top:42.485%;width:7.942%;height:4.788%" aria-label="Inkling Interaction" data-name="Inkling Interaction"></a>
+          <a class="tl-hit" href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener" style="left:89.574%;top:48.459%;width:9.202%;height:3.144%" aria-label="GPT-Live-1.2" data-name="GPT-Live-1.2"></a>
+          <a class="tl-hit" href="https://www.moss.cn/models/moss-live" target="_blank" rel="noopener" style="left:89.574%;top:52.754%;width:10.118%;height:3.144%" aria-label="MOSS-Live 1.1" data-name="MOSS-Live 1.1"></a>
+          <a class="tl-hit" href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener" style="left:89.574%;top:57.049%;width:6.720%;height:3.144%" aria-label="Skydive" data-name="Skydive"></a>
+          <a class="tl-hit tl-sec" href="#sec-speech" style="left:5.753%;top:76.037%;width:13.593%;height:9.433%" aria-label="Sec. 3 · Speech Interaction Models" data-name="Sec. 3 · Speech Interaction Models"></a>
+          <a class="tl-hit tl-sec" href="#sec-av-perception" style="left:20.211%;top:76.037%;width:23.978%;height:9.433%" aria-label="Sec. 4 · Audiovisual Perception in Interaction Models" data-name="Sec. 4 · Audiovisual Perception in Interaction Models"></a>
+          <a class="tl-hit tl-sec" href="#sec-av-generation" style="left:45.003%;top:76.037%;width:31.462%;height:9.433%" aria-label="Sec. 5 · Audiovisual Generation in Interaction Models" data-name="Sec. 5 · Audiovisual Generation in Interaction Models"></a>
+          <a class="tl-hit tl-sec" href="#sec-agentic" style="left:77.330%;top:76.037%;width:21.636%;height:9.433%" aria-label="Sec. 6 · Agentic Interaction Models" data-name="Sec. 6 · Agentic Interaction Models"></a>
+            </div>
+          </div>
+          <figcaption><strong>Evolution of interaction models.</strong> Speech is the common interface across all of them. Video first appears as an input in 2024 and as an output in 2026; each of the four input–output configurations can support agentic interaction through tool use or task delegation.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================== SETTINGS (Sec. 3–6) ============================== -->
+    <section id="settings" class="section">
+      <div class="wrap wide">
+        <div class="section-head">
+          <h2 class="section-title">Four Interaction Settings</h2>
+          <p class="section-lede">The survey organizes interaction models by whether video appears in the input and the output, and by whether the model acts on the user's behalf. For each setting it reviews architectures and representations, data and training, and evaluation.</p>
+        </div>
+
+        <!-- Sec. 3 -->
+        <article id="sec-speech" class="setting setting-speech">
+          <header class="setting-head">
+            <span class="setting-num">Sec. 3</span>
+            <h3>Speech Interaction Models</h3>
+            <p class="io"><span>Speech</span><span class="arrow" aria-hidden="true">→</span><span>Speech</span></p>
+          </header>
+          <p class="setting-desc">In real-time full-duplex dialogue, the assistant listens while speaking and uses the user's feedback to decide whether to continue, pause, or revise its reply. Turn-taking can be handled by an explicit controller that decides when to speak or yield the floor, or learned inside a unified model that processes both speakers' audio streams in parallel. The architecture determines where user feedback enters the system, and the speech representations determine which cues it retains.</p>
+          <div class="figure-panel setting-fig">
+            <a class="zoom" href="static/images/sec3-speech.svg" target="_blank" rel="noopener" title="Open full-size figure"><img src="static/images/sec3-speech.svg" width="840" height="117" loading="lazy" alt="Speech input flows into a speech interaction model, which outputs speech."></a>
+          </div>
+          <div class="topics">
+            <div><h4>Architectures &amp; representations</h4><ul><li>Architectures for spoken dialogue</li><li>Speech input and output representations</li></ul></div>
+            <div><h4>Training &amp; data</h4><ul><li>Multi-stage training and interaction alignment</li><li>Constructing full-duplex dialogue data</li></ul></div>
+            <div><h4>Evaluation</h4><ul><li>Response quality and turn-taking</li><li>Tool use and task completion</li><li>Reasoning over spoken input</li></ul></div>
+          </div>
+        </article>
+
+        <!-- Sec. 4 -->
+        <article id="sec-av-perception" class="setting setting-avin">
+          <header class="setting-head">
+            <span class="setting-num">Sec. 4</span>
+            <h3>Audiovisual Perception in Interaction Models</h3>
+            <p class="io"><span>Speech + video</span><span class="arrow" aria-hidden="true">→</span><span>Speech</span></p>
+          </header>
+          <p class="setting-desc">Visual information helps resolve what the user is referring to, whether the relevant evidence is still in view or appeared earlier, and helps decide when to respond. User utterances and related visual events may occur at different times, and the scene may keep changing while the model speaks. A full-duplex model must therefore tell events that warrant speaking up or revising a reply from changes that should leave the conversation uninterrupted.</p>
+          <div class="figure-panel setting-fig">
+            <a class="zoom" href="static/images/sec4-av-perception.svg" target="_blank" rel="noopener" title="Open full-size figure"><img src="static/images/sec4-av-perception.svg" width="840" height="149" loading="lazy" alt="Audio and video inputs flow into an audiovisual speech interaction model, which outputs speech."></a>
+          </div>
+          <div class="topics">
+            <div><h4>Modeling approaches</h4><ul><li>Audiovisual turn-taking</li><li>Architectures for audiovisual speech interaction</li><li>Audiovisual representations and fusion</li></ul></div>
+            <div><h4>Data &amp; training</h4><ul><li>Audiovisual interaction data construction</li><li>Training strategies for audiovisual interaction</li></ul></div>
+            <div><h4>Evaluation</h4><ul><li>Evaluation in isolation</li><li>Evaluation during continuous interaction</li></ul></div>
+          </div>
+        </article>
+
+        <!-- Sec. 5 -->
+        <article id="sec-av-generation" class="setting setting-avout">
+          <header class="setting-head">
+            <span class="setting-num">Sec. 5</span>
+            <h3>Audiovisual Generation in Interaction Models</h3>
+            <p class="io"><span>Speech (+ video)</span><span class="arrow" aria-hidden="true">→</span><span>Speech + video</span></p>
+          </header>
+          <p class="setting-desc">Interaction models with audiovisual outputs generate synchronized speech and video, from audio alone or from audio and live user video. In cascaded systems the assistant's speech drives the avatar; other models generate speech and video jointly. If the user corrects the assistant during playback, it may need to interrupt both speech and the matching lip movements, while still keeping eye contact or acknowledging the user with a nod. Interactive world models extend visual feedback beyond the avatar to a shared scene.</p>
+          <div class="figure-panel setting-fig">
+            <a class="zoom" href="static/images/sec5-av-generation.svg" target="_blank" rel="noopener" title="Open full-size figure"><img src="static/images/sec5-av-generation.svg" width="840" height="186" loading="lazy" alt="Audio and optional user video, together with an assistant portrait and output history, flow into an interaction and generation module that outputs speech and avatar video."></a>
+          </div>
+          <div class="topics">
+            <div><h4>Model architectures</h4><ul><li>Speech-driven avatar generation</li><li>Interactive audiovisual generation</li></ul></div>
+            <div><h4>Data &amp; objectives</h4><ul><li>Training data and annotation</li><li>Interaction modeling</li><li>Audiovisual generation</li></ul></div>
+            <div><h4>Evaluation</h4><ul><li>Audiovisual generation quality</li><li>Interaction quality</li></ul></div>
+          </div>
+        </article>
+
+        <!-- Sec. 6 -->
+        <article id="sec-agentic" class="setting setting-agentic">
+          <header class="setting-head">
+            <span class="setting-num">Sec. 6</span>
+            <h3>Agentic Interaction Models</h3>
+            <p class="io"><span>Speech (+ video)</span><span class="arrow" aria-hidden="true">→</span><span>Speech + actions</span></p>
+          </header>
+          <p class="setting-desc">Agentic interaction models coordinate dialogue with task execution. The conversational frontend can call tools directly, delegate a goal to a backend agent, or choose between the two. A spoken correction or a change on screen can alter a task already in progress, so the agent must keep its task state consistent with the latest request and confirm that the result actually reached the user.</p>
+          <div class="figure-panel setting-fig">
+            <a class="zoom" href="static/images/sec6-agentic.svg" target="_blank" rel="noopener" title="Open full-size figure"><img src="static/images/sec6-agentic.svg" width="840" height="220" loading="lazy" alt="Speech and optional video inputs flow into an agentic interaction model that sends actions to tools and services and receives results, and outputs speech and an optional display."></a>
+          </div>
+          <div class="topics">
+            <div><h4>Architectures</h4><ul><li>Direct and delegated execution</li><li>Context and task management</li><li>Concurrent dialogue and execution</li></ul></div>
+            <div><h4>Training</h4><ul><li>Interaction data and labels</li><li>Supervised learning of tool use and delegation</li><li>Reinforcement learning for task execution</li></ul></div>
+            <div><h4>Evaluation</h4><ul><li>Tool use and task success</li><li>Task continuity and result delivery</li><li>Timing of execution and delivery</li></ul></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================== DATASETS & BENCHMARKS (Sec. 7) ============================== -->
+    <section id="benchmarks" class="section section-soft">
+      <div class="wrap wide">
+        <div class="section-head">
+          <span class="setting-num">Sec. 7</span>
+          <h2 class="section-title">Datasets and Benchmarks for Interaction</h2>
+          <p class="section-lede">We compare the signals that public datasets preserve with the behaviors that benchmarks actually score, and ask how well current protocols capture the temporal dynamics of real interaction: the content, timing, and audiovisual quality of responses, and the outcomes of actions taken on the user's behalf.</p>
+        </div>
+
+        <div class="cards three">
+          <article class="card">
+            <p class="card-stat">24 <span>datasets</span></p>
+            <h3>Interaction datasets</h3>
+            <p>Compared by the signals and annotations they provide. Separate speaker tracks preserve the timing of pauses and overlaps. Synchronized recordings link each voice to visible behavior, and two-party recordings capture how the listener reacts. Task datasets label dialogue states, tool calls, and routing.</p>
+            <ul class="counts">
+              <li><span>Speech and turn-taking</span><b>10</b></li>
+              <li><span>Audiovisual input</span><b>6</b></li>
+              <li><span>Audiovisual output</span><b>3</b></li>
+              <li><span>Task dialogue and tool use</span><b>5</b></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <p class="card-stat">75 <span>benchmarks</span></p>
+            <h3>Benchmark coverage</h3>
+            <p>Which capabilities are scored: response <i>content</i>, <i>voice</i>, and <i>visuals</i>; dialogue <i>floor</i> control, <i>timing</i>, and <i>initiative</i>; <i>memory</i> and <i>resumption</i>; and task <i>calls</i> and final <i>state</i>.</p>
+            <ul class="counts">
+              <li><span>Audio and speech understanding</span><b>7</b></li>
+              <li><span>Audiovisual understanding</span><b>8</b></li>
+              <li><span>Spoken dialogue and response quality</span><b>6</b></li>
+              <li><span>Turn-taking and interruption handling</span><b>12</b></li>
+              <li><span>Streaming and proactive interaction</span><b>13</b></li>
+              <li><span>Audiovisual generation</span><b>6</b></li>
+              <li><span>Multimodal memory</span><b>7</b></li>
+              <li><span>Tool use and task execution</span><b>16</b></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <p class="card-stat card-stat-text">Protocols &amp; metrics</p>
+            <h3>How interaction is scored</h3>
+            <p>Inputs can be presented in full or streamed. Even streamed user turns may follow a fixed script, whereas in adaptive protocols the assistant's behavior shapes when the user interrupts or what they say next.</p>
+            <dl class="defs">
+              <div><dt>Stop latency</dt><dd>how long the assistant keeps speaking after the user starts</dd></div>
+              <div><dt>Response latency</dt><dd>from the end of the user's utterance to the assistant's next one</dd></div>
+              <div><dt>Time windows</dt><dd>alerts and tool calls must occur within predefined windows</dd></div>
+              <div><dt>Scoring</dt><dd>rule-based, signal-based, language-model graders, and human comparison</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CHALLENGES (Sec. 8) ============================== -->
+    <section id="challenges" class="section">
+      <div class="wrap wide">
+        <div class="section-head">
+          <span class="setting-num">Sec. 8</span>
+          <h2 class="section-title">Challenges and Future Directions</h2>
+          <p class="section-lede">Real-time interaction models face a tension absent from turn-based AI: <em>an assistant can respond too late to help, or act too soon for the user to correct it.</em> Because the system speaks, expresses, and acts before user intent is fully revealed, and its own output shapes what the user does next, real-time interaction is a closed-loop control problem under uncertainty.</p>
+        </div>
+
+        <div class="cards two">
+          <article class="card frontier">
+            <span class="frontier-num">01</span>
+            <h3>Full-Duplex Interaction Dynamics</h3>
+            <p class="insight">Speaking earlier does not shorten the wait for a reliable answer.</p>
+            <p>Models still confuse backchannels with genuine interruptions and struggle with bystander speech and interference. Future models should separate taking the floor from committing to an answer, gather visual evidence only when it is likely to change a decision, and be measured by the time until users receive reliable, actionable information.</p>
+          </article>
+
+          <article class="card frontier">
+            <span class="frontier-num">02</span>
+            <h3>Proactive Initiative</h3>
+            <p class="insight">By the time a model is certain that intervention is warranted, the window to prevent an error may have already closed.</p>
+            <p>A change on screen may be a mistake or a deliberate change of goal. Proactivity should be treated as cost-sensitive decision-making under evolving intent. Because silence is ambiguous as a supervision signal, counterfactual training and evaluation are needed to separate valuable initiative from disruptive false alarms.</p>
+          </article>
+
+          <article class="card frontier">
+            <span class="frontier-num">03</span>
+            <h3>Controllable Audiovisual Generation</h3>
+            <p class="insight">Vocal tone and facial expression act as live feedback cues that determine whether users notice a misunderstanding.</p>
+            <p>Live systems still fall short in naturalness, realism, and fine-grained control over pace, prosody, emotion, and turn-taking style. Conditioning prosody, gaze, and facial feedback on a shared conversational state and calibrated uncertainty points toward lifelike, controllable, and cleanly interruptible delivery.</p>
+          </article>
+
+          <article class="card frontier">
+            <span class="frontier-num">04</span>
+            <h3>Human–AI Collaboration</h3>
+            <p class="insight">An assistant may acknowledge a correction in speech while a background process keeps acting on the outdated instruction.</p>
+            <p>Frontend–backend coordination calls for tracking which instruction authorized each action. In live computer use, faster autonomous execution does not automatically make collaboration more efficient. Agents should surface intent before irreversible steps, spend perception and reasoning where decisions are sensitive, and be judged by total collaborative effort.</p>
+          </article>
+        </div>
+
+        <blockquote class="pull pull-wide">
+          <span class="pull-label">Toward unified timeline modeling</span>
+          How can an interactive system remain responsive under incomplete information while continuously revising what it understands, expresses, and executes on a shared timeline?
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============================== CITATION ============================== -->
+    <section id="citation" class="section section-soft">
+      <div class="wrap narrow">
+        <h2 class="section-title">Citation</h2>
+        <p class="section-lede">The BibTeX entry will be updated with the author list and arXiv identifier when the paper is released.</p>
+        <div class="bibtex">
+          <button class="copy" type="button" data-copy="#bibtex-code" aria-label="Copy BibTeX">Copy</button>
+<pre><code id="bibtex-code">@article{interactionmodels2026survey,
+  title   = {Interaction Models: Foundations, Advances, and Opportunities},
+  author  = {TBD},
+  journal = {arXiv preprint},
+  year    = {TBD}
+}</code></pre>
+        </div>
+
+        <div class="contribute">
+          <h3>Missing a model, dataset, or benchmark?</h3>
+          <p>We maintain a curated paper list alongside the survey. Suggestions are welcome as issues or pull requests on the <a href="https://github.com/Chengbin-Liang/Awesome-Interaction-Models" target="_blank" rel="noopener">Awesome Interaction Models</a> repository.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap wide">
+      <p>Interaction Models: Foundations, Advances, and Opportunities</p>
+      <p class="muted">Figures are from the survey. Model names in the timeline link to their original papers or release pages.</p>
+    </div>
+  </footer>
+
+  <script src="static/js/main.js" defer></script>
+</body>
+</html>
