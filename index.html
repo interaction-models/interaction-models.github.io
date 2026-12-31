@@ -43,17 +43,38 @@
         <h1 class="title">Interaction Models</h1>
         <p class="subtitle">Foundations, Advances, and Opportunities</p>
 
-        <!--
-          Authors and affiliations are not finalized yet.
-          When ready, replace the placeholder below, e.g.:
-          <p class="authors">
-            <span class="author"><a href="#">First Author</a><sup>1,*</sup></span>
-            <span class="author"><a href="#">Second Author</a><sup>2,*</sup></span>
-          </p>
-          <p class="affiliations"><span><sup>1</sup>Institution A</span> <span><sup>2</sup>Institution B</span></p>
-          <p class="notes"><sup>*</sup>Equal contribution</p>
-        -->
-        <p class="authors authors-pending">Authors to be announced</p>
+        <!-- Author list follows main.tex of the paper. To link a name, wrap it in <a href="...">. -->
+        <p class="authors">
+          <span class="author">Chengbin Liang<sup>1,*</sup></span>
+          <span class="author">Borui Kang<sup>*,†</sup></span>
+          <span class="author">Jianan Shi<sup>1,*</sup></span>
+          <span class="author">Yukun Cui<sup>†</sup></span>
+          <span class="author">Yueran Zhong<sup>†</sup></span>
+          <span class="author">Chunxun Zhang<sup>†</sup></span>
+          <span class="author">Qizhen Wang<sup>†</sup></span>
+          <span class="author">Hangjie Yuan<sup>2</sup></span>
+          <span class="author">Zixiang Zhao<sup>3</sup></span>
+          <span class="author">Qi Zhu<sup>4</sup></span>
+          <span class="author">Zhijin Qin<sup>1</sup></span>
+          <span class="author">Tao Feng<sup>1,✉</sup></span>
+          <span class="author">Minlie Huang<sup>1,✉</sup></span>
+        </p>
+        <p class="affiliations">
+          <span><sup>1</sup>Tsinghua University</span>
+          <span><sup>2</sup>Zhejiang University</span>
+          <span><sup>3</sup>ETH Zürich</span>
+          <span><sup>4</sup>LingX Intelligence</span>
+        </p>
+        <p class="notes">
+          <span><sup>*</sup>Equal contribution</span>
+          <span><sup>†</sup>Interns at Tsinghua University</span>
+          <span><sup>✉</sup>Corresponding authors</span>
+        </p>
+        <div class="logos">
+          <img src="static/images/logos/tsinghua.png" alt="Tsinghua University" width="136" height="46">
+          <img src="static/images/logos/zju.png" alt="Zhejiang University" width="152" height="42">
+          <img src="static/images/logos/eth-zurich.png" alt="ETH Zürich" width="156" height="26">
+        </div>
 
         <div class="actions">
           <!-- Replace with <a class="btn" href="https://arxiv.org/abs/XXXX.XXXXX"> once the paper is public. -->
@@ -86,7 +107,7 @@
         <figure class="figure">
           <div class="figure-panel">
             <a class="zoom" href="static/images/teaser-four-dimensions.svg" target="_blank" rel="noopener" title="Open full-size figure"><img src="static/images/teaser-four-dimensions.svg" width="960" height="438"
-                 alt="Four panels contrasting conventional and real-time interaction: (a) turn-based versus full-duplex speech with a backchannel and an interruption; (b) speech-only versus audiovisual interaction where the assistant reads a gate sign; (c) reactive versus proactive interaction where the assistant announces a canceled flight; (d) conversation versus task execution where the user redirects a booking from Thursday to Friday."></a>
+                 alt="Four panels contrasting conventional and real-time interaction: (a) turn-based versus full-duplex speech with a backchannel and an interruption; (b) speech-only versus audiovisual interaction where both sides exchange video alongside speech and the assistant answers which gate it is; (c) reactive versus proactive interaction where the assistant announces a canceled flight; (d) conversation versus task execution where the user redirects a booking from Thursday to Friday."></a>
           </div>
           <figcaption><strong>Four dimensions of real-time interaction.</strong> (a) In full-duplex dialogue, speech can overlap during a brief acknowledgment or an interruption (shaded intervals). (b) The assistant interprets visual cues and responds with speech and facial expressions. (c) An environmental change prompts the assistant to speak first. (d) The user redirects a task in progress through a spoken correction.</figcaption>
         </figure>
@@ -97,7 +118,7 @@
     <section id="abstract" class="section">
       <div class="wrap narrow">
         <h2 class="section-title">Abstract</h2>
-        <p class="abstract">Real-time interaction requires models to continuously process incoming information and adapt their behavior even while speaking or executing tasks. Full-duplex interaction provides the foundation for this capability and raises a central question: <em>when and how should new information influence what a model says and does?</em> Research addressing this question remains fragmented across speech, multimodal, and agentic interaction. In this survey, we bring these research directions together through the unifying lens of full-duplex interaction. We begin with full-duplex speech interaction, examining how models listen while speaking and dynamically manage conversational turns. We then explore how audiovisual perception and generation extend the ways models interpret user intentions and express feedback. We further examine how agentic interaction enables models to coordinate ongoing dialogue with task execution as user intentions and task states evolve. We systematically review the architectures, representations, data construction strategies, and training paradigms underlying these capabilities. We also analyze existing datasets and benchmarks to assess how well current evaluation protocols capture the temporal dynamics of real-world interaction. Finally, we identify open challenges and outline future research directions toward more natural and proactive real-time interaction and sustained human–AI collaboration.</p>
+        <p class="abstract">Real-time interaction requires models to continuously process incoming information and adapt their behavior even while speaking or executing tasks. Full-duplex interaction provides the foundation for this capability and raises a central question: <em>when and how should new information influence what a model says and does?</em> Research addressing this question remains fragmented across speech, multimodal, and agentic interaction. This survey brings these research directions together through the unifying lens of full-duplex interaction. The discussion begins with full-duplex speech interaction, examining how models listen while speaking and dynamically manage conversational turns. It then turns to audiovisual perception and generation, which extend the ways models interpret user intentions and express feedback. Agentic interaction goes a step further, enabling models to coordinate ongoing dialogue with task execution as user intentions and task states evolve. Across these settings, we systematically review the underlying architectures, representations, data construction strategies, and training paradigms. An analysis of existing datasets and benchmarks further assesses how well current evaluation protocols capture the temporal dynamics of real-world interaction. Finally, we identify open challenges and outline future research directions toward more natural and proactive real-time interaction and sustained human–AI collaboration.</p>
 
         <blockquote class="pull">
           <span class="pull-label">Central question</span>
@@ -163,7 +184,7 @@
           <a class="tl-hit" href="https://docs.grok.com/developers/release-notes" target="_blank" rel="noopener" style="left:46.047%;top:28.014%;width:9.774%;height:3.144%" aria-label="Grok Voice 2.0" data-name="Grok Voice 2.0"></a>
           <a class="tl-hit" href="https://help.aliyun.com/zh/model-studio/qwen-audio-3-0-realtime-plus" target="_blank" rel="noopener" style="left:46.047%;top:32.345%;width:9.851%;height:4.788%" aria-label="Qwen-Audio-3.0-Realtime-Plus" data-name="Qwen-Audio-3.0-Realtime-Plus"></a>
           <a class="tl-hit" href="https://arxiv.org/abs/2609.21967" target="_blank" rel="noopener" style="left:46.047%;top:38.355%;width:10.004%;height:4.788%" aria-label="NemotronLabs VoiceChat" data-name="NemotronLabs VoiceChat"></a>
-          <a class="tl-hit" href="https://www.boson.ai/blog/higgs-realtime-1-5" target="_blank" rel="noopener" style="left:46.047%;top:44.364%;width:8.530%;height:4.788%" aria-label="Higgs Realtime v1" data-name="Higgs Realtime v1"></a>
+          <a class="tl-hit" href="https://www.boson.ai/blog/higgs-realtime" target="_blank" rel="noopener" style="left:46.047%;top:44.364%;width:8.530%;height:4.788%" aria-label="Higgs Realtime v1" data-name="Higgs Realtime v1"></a>
           <a class="tl-hit" href="https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction" target="_blank" rel="noopener" style="left:46.047%;top:50.339%;width:9.164%;height:3.144%" aria-label="SeedRealtime" data-name="SeedRealtime"></a>
           <a class="tl-hit" href="https://arxiv.org/abs/2609.14005" target="_blank" rel="noopener" style="left:56.623%;top:7.505%;width:8.514%;height:4.788%" aria-label="StepAudio 3 Realtime" data-name="StepAudio 3 Realtime"></a>
           <a class="tl-hit" href="https://arxiv.org/abs/2609.25195" target="_blank" rel="noopener" style="left:56.623%;top:13.515%;width:9.164%;height:4.788%" aria-label="Qwen-Audio-Agent" data-name="Qwen-Audio-Agent"></a>
@@ -211,7 +232,7 @@
           <a class="tl-hit tl-sec" href="#sec-agentic" style="left:77.330%;top:76.037%;width:21.636%;height:9.433%" aria-label="Sec. 6 · Agentic Interaction Models" data-name="Sec. 6 · Agentic Interaction Models"></a>
             </div>
           </div>
-          <figcaption><strong>Evolution of interaction models.</strong> Speech is the common interface across all of them. Video first appears as an input in 2024 and as an output in 2026; each of the four input–output configurations can support agentic interaction through tool use or task delegation.</figcaption>
+          <figcaption><strong>Evolution of interaction models.</strong> Speech is the common interface across all of them. Video first appears as an input in 2024 and as an output in 2026, and all four input–output configurations are represented among the models released in the second half of 2026. Each configuration can support agentic interaction through tool use or task delegation.</figcaption>
         </figure>
       </div>
     </section>
@@ -221,7 +242,7 @@
       <div class="wrap wide">
         <div class="section-head">
           <h2 class="section-title">Four Interaction Settings</h2>
-          <p class="section-lede">The survey organizes interaction models by whether video appears in the input and the output, and by whether the model acts on the user's behalf. For each setting it reviews architectures and representations, data and training, and evaluation.</p>
+          <p class="section-lede">The survey organizes interaction models by whether video appears in the input and the output, and by whether the model acts on the user's behalf. For each setting it reviews model architectures, training data and methods, and evaluation.</p>
         </div>
 
         <!-- Sec. 3 -->
@@ -237,8 +258,8 @@
           </div>
           <div class="topics">
             <div><h4>Architectures &amp; representations</h4><ul><li>Architectures for spoken dialogue</li><li>Speech input and output representations</li></ul></div>
-            <div><h4>Training &amp; data</h4><ul><li>Multi-stage training and interaction alignment</li><li>Constructing full-duplex dialogue data</li></ul></div>
-            <div><h4>Evaluation</h4><ul><li>Response quality and turn-taking</li><li>Tool use and task completion</li><li>Reasoning over spoken input</li></ul></div>
+            <div><h4>Training data &amp; methods</h4><ul><li>Training for full-duplex dialogue</li><li>Dialogue data construction</li></ul></div>
+            <div><h4>Evaluation</h4><ul><li>Conversational interaction</li><li>Reasoning over spoken input</li></ul></div>
           </div>
         </article>
 
@@ -249,13 +270,13 @@
             <h3>Audiovisual Perception in Interaction Models</h3>
             <p class="io"><span>Speech + video</span><span class="arrow" aria-hidden="true">→</span><span>Speech</span></p>
           </header>
-          <p class="setting-desc">Visual information helps resolve what the user is referring to, whether the relevant evidence is still in view or appeared earlier, and helps decide when to respond. User utterances and related visual events may occur at different times, and the scene may keep changing while the model speaks. A full-duplex model must therefore tell events that warrant speaking up or revising a reply from changes that should leave the conversation uninterrupted.</p>
+          <p class="setting-desc">Visual information helps resolve what the user is referring to, whether the relevant evidence is still in view or appeared earlier, and helps decide when to respond. User utterances and related visual events may occur at different times, and the scene may keep changing while the model speaks. Models therefore need to align audio and video in time, retain relevant interaction history, and tell events that warrant speaking up or revising a reply from changes that should leave the conversation uninterrupted.</p>
           <div class="figure-panel setting-fig">
             <a class="zoom" href="static/images/sec4-av-perception.svg" target="_blank" rel="noopener" title="Open full-size figure"><img src="static/images/sec4-av-perception.svg" width="840" height="149" loading="lazy" alt="Audio and video inputs flow into an audiovisual speech interaction model, which outputs speech."></a>
           </div>
           <div class="topics">
-            <div><h4>Modeling approaches</h4><ul><li>Audiovisual turn-taking</li><li>Architectures for audiovisual speech interaction</li><li>Audiovisual representations and fusion</li></ul></div>
-            <div><h4>Data &amp; training</h4><ul><li>Audiovisual interaction data construction</li><li>Training strategies for audiovisual interaction</li></ul></div>
+            <div><h4>Architectures &amp; representations</h4><ul><li>Audiovisual turn-taking</li><li>Architectures for audiovisual speech interaction</li><li>Audiovisual representations and fusion</li></ul></div>
+            <div><h4>Training data &amp; methods</h4><ul><li>Audiovisual interaction data construction</li><li>Training strategies for audiovisual interaction</li></ul></div>
             <div><h4>Evaluation</h4><ul><li>Evaluation in isolation</li><li>Evaluation during continuous interaction</li></ul></div>
           </div>
         </article>
@@ -267,13 +288,13 @@
             <h3>Audiovisual Generation in Interaction Models</h3>
             <p class="io"><span>Speech (+ video)</span><span class="arrow" aria-hidden="true">→</span><span>Speech + video</span></p>
           </header>
-          <p class="setting-desc">Interaction models with audiovisual outputs generate synchronized speech and video, from audio alone or from audio and live user video. In cascaded systems the assistant's speech drives the avatar; other models generate speech and video jointly. If the user corrects the assistant during playback, it may need to interrupt both speech and the matching lip movements, while still keeping eye contact or acknowledging the user with a nod. Interactive world models extend visual feedback beyond the avatar to a shared scene.</p>
+          <p class="setting-desc">Interaction models with audiovisual outputs generate synchronized speech and video, from audio alone or from audio and live user video. Some systems drive an avatar's facial movements from the assistant's speech, while others generate speech and video jointly. If the user corrects the assistant during playback, it may need to stop both speech and the matching lip movements while still acknowledging the user through facial expressions or a nod. In interactive world models, visual feedback extends beyond the avatar to a shared scene that evolves with the user's actions and instructions.</p>
           <div class="figure-panel setting-fig">
             <a class="zoom" href="static/images/sec5-av-generation.svg" target="_blank" rel="noopener" title="Open full-size figure"><img src="static/images/sec5-av-generation.svg" width="840" height="186" loading="lazy" alt="Audio and optional user video, together with an assistant portrait and output history, flow into an interaction and generation module that outputs speech and avatar video."></a>
           </div>
           <div class="topics">
-            <div><h4>Model architectures</h4><ul><li>Speech-driven avatar generation</li><li>Interactive audiovisual generation</li></ul></div>
-            <div><h4>Data &amp; objectives</h4><ul><li>Training data and annotation</li><li>Interaction modeling</li><li>Audiovisual generation</li></ul></div>
+            <div><h4>Architectures</h4><ul><li>Speech-driven avatar generation</li><li>Joint audiovisual generation</li></ul></div>
+            <div><h4>Training data &amp; methods</h4><ul><li>Training data and annotation</li><li>Interaction modeling</li><li>Audiovisual generation</li></ul></div>
             <div><h4>Evaluation</h4><ul><li>Audiovisual generation quality</li><li>Interaction quality</li></ul></div>
           </div>
         </article>
@@ -285,13 +306,13 @@
             <h3>Agentic Interaction Models</h3>
             <p class="io"><span>Speech (+ video)</span><span class="arrow" aria-hidden="true">→</span><span>Speech + actions</span></p>
           </header>
-          <p class="setting-desc">Agentic interaction models coordinate dialogue with task execution. The conversational frontend can call tools directly, delegate a goal to a backend agent, or choose between the two. A spoken correction or a change on screen can alter a task already in progress, so the agent must keep its task state consistent with the latest request and confirm that the result actually reached the user.</p>
+          <p class="setting-desc">Agentic interaction models coordinate dialogue with task execution. Users can follow a task's progress and revise their instructions while it is underway, and interrupting a spoken response does not necessarily mean the task should stop. The conversational frontend can call tools directly or delegate a goal to a backend agent. Either way, the system must work out how the latest instruction affects actions already in progress, and confirm that the result actually reached the user.</p>
           <div class="figure-panel setting-fig">
             <a class="zoom" href="static/images/sec6-agentic.svg" target="_blank" rel="noopener" title="Open full-size figure"><img src="static/images/sec6-agentic.svg" width="840" height="220" loading="lazy" alt="Speech and optional video inputs flow into an agentic interaction model that sends actions to tools and services and receives results, and outputs speech and an optional display."></a>
           </div>
           <div class="topics">
             <div><h4>Architectures</h4><ul><li>Direct and delegated execution</li><li>Context and task management</li><li>Concurrent dialogue and execution</li></ul></div>
-            <div><h4>Training</h4><ul><li>Interaction data and labels</li><li>Supervised learning of tool use and delegation</li><li>Reinforcement learning for task execution</li></ul></div>
+            <div><h4>Training data &amp; methods</h4><ul><li>Interaction data and labels</li><li>Supervised learning of tool use and delegation</li><li>Reinforcement learning for task execution</li></ul></div>
             <div><h4>Evaluation</h4><ul><li>Tool use and task success</li><li>Task continuity and result delivery</li><li>Timing of execution and delivery</li></ul></div>
           </div>
         </article>
@@ -339,12 +360,12 @@
           <article class="card">
             <p class="card-stat card-stat-text">Protocols &amp; metrics</p>
             <h3>How interaction is scored</h3>
-            <p>Inputs can be presented in full or streamed. Even streamed user turns may follow a fixed script, whereas in adaptive protocols the assistant's behavior shapes when the user interrupts or what they say next.</p>
+            <p>In <i>offline</i> evaluation, models receive complete requests or video segments that end at the query time. In <i>online</i> evaluation, they respond as the interaction unfolds. Follow-up user turns may replay a fixed script, or adapt when and what the user says next to the assistant's answers.</p>
             <dl class="defs">
               <div><dt>Stop latency</dt><dd>how long the assistant keeps speaking after the user starts</dd></div>
-              <div><dt>Response latency</dt><dd>from the end of the user's utterance to the assistant's next one</dd></div>
-              <div><dt>Time windows</dt><dd>alerts and tool calls must occur within predefined windows</dd></div>
-              <div><dt>Scoring</dt><dd>rule-based, signal-based, language-model graders, and human comparison</dd></div>
+              <div><dt>Response latency</dt><dd>from the end of the user's utterance to the start of the assistant's next reply</dd></div>
+              <div><dt>Time windows</dt><dd>spoken alerts or tool calls must occur within a specified window</dd></div>
+              <div><dt>Scoring</dt><dd>programmed rules, signal analysis, language-model graders, and human raters</dd></div>
             </dl>
           </article>
         </div>
@@ -357,42 +378,49 @@
         <div class="section-head">
           <span class="setting-num">Sec. 8</span>
           <h2 class="section-title">Challenges and Future Directions</h2>
-          <p class="section-lede">Real-time interaction models face a tension absent from turn-based AI: <em>an assistant can respond too late to help, or act too soon for the user to correct it.</em> Because the system speaks, expresses, and acts before user intent is fully revealed, and its own output shapes what the user does next, real-time interaction is a closed-loop control problem under uncertainty.</p>
+          <p class="section-lede">Despite rapid progress, fundamental challenges remain. They grow more complex as full-duplex interaction expands from speech to continuous audiovisual input and output, and as models coordinate ongoing dialogue with external task execution.</p>
         </div>
 
-        <div class="cards two">
+        <div class="frontiers">
           <article class="card frontier">
-            <span class="frontier-num">01</span>
-            <h3>Full-Duplex Interaction Dynamics</h3>
-            <p class="insight">Speaking earlier does not shorten the wait for a reliable answer.</p>
-            <p>Models still confuse backchannels with genuine interruptions and struggle with bystander speech and interference. Future models should separate taking the floor from committing to an answer, gather visual evidence only when it is likely to change a decision, and be measured by the time until users receive reliable, actionable information.</p>
+            <header class="frontier-head">
+              <span class="frontier-num">01</span>
+              <h3>Full-Duplex Interaction Dynamics</h3>
+            </header>
+            <dl class="subpoints">
+              <div><dt>Fundamental challenges</dt><dd>Models still struggle to tell brief backchannels from genuine interruptions, filter out bystander speech, and keep turn-taking stable under acoustic or visual interference.</dd></div>
+              <div><dt>Real-time calibration</dt><dd>Reasoning while listening cuts latency, but later speech can change the request. Models must decide what can be said immediately, such as a brief acknowledgment, and what needs more reasoning before committing to a conclusion.</dd></div>
+              <div><dt>Real-time response</dt><dd>Keeping the responsiveness of full-duplex speech with continuous audiovisual input and output remains hard. Visual cues such as gaze help disambiguate overlapping speech, but waiting for them adds latency.</dd></div>
+              <div><dt>Proactive interaction</dt><dd>Deciding whether and when to take the initiative, based on events in the environment, the user's conversational state, and task status, is a defining aspect of interactive intelligence.</dd></div>
+            </dl>
           </article>
 
           <article class="card frontier">
-            <span class="frontier-num">02</span>
-            <h3>Proactive Initiative</h3>
-            <p class="insight">By the time a model is certain that intervention is warranted, the window to prevent an error may have already closed.</p>
-            <p>A change on screen may be a mistake or a deliberate change of goal. Proactivity should be treated as cost-sensitive decision-making under evolving intent. Because silence is ambiguous as a supervision signal, counterfactual training and evaluation are needed to separate valuable initiative from disruptive false alarms.</p>
+            <header class="frontier-head">
+              <span class="frontier-num">02</span>
+              <h3>Naturalness and Audiovisual Expression</h3>
+            </header>
+            <dl class="subpoints">
+              <div><dt>Naturalness and expressive control</dt><dd>Fine-grained control over speaking rate, prosody, emotion, and turn-taking style is still limited, and expressive behavior is hard to keep consistent over long interactions. Natural interaction requires coherence across linguistic content, vocal delivery, and nonverbal behavior.</dd></div>
+              <div><dt>Audiovisual expression</dt><dd>When interrupted, an assistant should stop speaking promptly while bringing facial movements and gestures to a natural close, and give fitting nonverbal feedback while listening. With interactive world models, generation extends to shared virtual environments that respond to the user.</dd></div>
+            </dl>
           </article>
 
           <article class="card frontier">
-            <span class="frontier-num">03</span>
-            <h3>Controllable Audiovisual Generation</h3>
-            <p class="insight">Vocal tone and facial expression act as live feedback cues that determine whether users notice a misunderstanding.</p>
-            <p>Live systems still fall short in naturalness, realism, and fine-grained control over pace, prosody, emotion, and turn-taking style. Conditioning prosody, gaze, and facial feedback on a shared conversational state and calibrated uncertainty points toward lifelike, controllable, and cleanly interruptible delivery.</p>
-          </article>
-
-          <article class="card frontier">
-            <span class="frontier-num">04</span>
-            <h3>Human–AI Collaboration</h3>
-            <p class="insight">An assistant may acknowledge a correction in speech while a background process keeps acting on the outdated instruction.</p>
-            <p>Frontend–backend coordination calls for tracking which instruction authorized each action. In live computer use, faster autonomous execution does not automatically make collaboration more efficient. Agents should surface intent before irreversible steps, spend perception and reasoning where decisions are sensitive, and be judged by total collaborative effort.</p>
+            <header class="frontier-head">
+              <span class="frontier-num">03</span>
+              <h3>Agentic Interaction</h3>
+            </header>
+            <dl class="subpoints">
+              <div><dt>Frontend–backend coordination</dt><dd>An assistant may acknowledge a revised instruction while a backend agent keeps acting on the original request. Models should adapt pending actions to the latest instructions, account for completed actions and their dependencies, and report progress and outcomes accurately.</dd></div>
+              <div><dt>Real-time computer use</dt><dd>Systems such as Skydive listen to the user and watch the screen while operating a shared interface. Models should allocate perception and reasoning where changes affect decisions, and evaluation should count the effort users spend supervising, redirecting, and recovering from errors.</dd></div>
+            </dl>
           </article>
         </div>
 
         <blockquote class="pull pull-wide">
-          <span class="pull-label">Toward unified timeline modeling</span>
-          How can an interactive system remain responsive under incomplete information while continuously revising what it understands, expresses, and executes on a shared timeline?
+          <span class="pull-label">Conclusion</span>
+          Progress in interaction models should be measured by how effectively people and AI can accomplish tasks together.
         </blockquote>
       </div>
     </section>
@@ -401,12 +429,14 @@
     <section id="citation" class="section section-soft">
       <div class="wrap narrow">
         <h2 class="section-title">Citation</h2>
-        <p class="section-lede">The BibTeX entry will be updated with the author list and arXiv identifier when the paper is released.</p>
+        <p class="section-lede">The BibTeX entry will be updated with the arXiv identifier and year when the paper is released.</p>
         <div class="bibtex">
           <button class="copy" type="button" data-copy="#bibtex-code" aria-label="Copy BibTeX">Copy</button>
-<pre><code id="bibtex-code">@article{interactionmodels2026survey,
+<pre><code id="bibtex-code">@article{liang-interaction-models,
   title   = {Interaction Models: Foundations, Advances, and Opportunities},
-  author  = {TBD},
+  author  = {Liang, Chengbin and Kang, Borui and Shi, Jianan and Cui, Yukun and
+             Zhong, Yueran and Zhang, Chunxun and Wang, Qizhen and Yuan, Hangjie and
+             Zhao, Zixiang and Zhu, Qi and Qin, Zhijin and Feng, Tao and Huang, Minlie},
   journal = {arXiv preprint},
   year    = {TBD}
 }</code></pre>
